@@ -1,1 +1,1 @@
-print("Hello how are you?\nI am fine")
+print("Hello how are you?\nI am fine\\newline")
